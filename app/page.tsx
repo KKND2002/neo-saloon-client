@@ -67,3 +67,6 @@ export default function Home() {
     </div>
   );
 }
+
+
+// postgres://0bbb6f7a06646a87f798b3f780f8a8144ea762dec488867c70a95ad99c1c845b:sk_DnCPMeKFtSzcjrr3Ys4Es@db.prisma.io:5432/postgres?sslmode=require

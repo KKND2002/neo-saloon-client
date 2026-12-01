@@ -16,5 +16,9 @@ model Student{
   name String
   email String @id
   city String
+}
 
+model Course{
+  id String @id
+  name String
 }
